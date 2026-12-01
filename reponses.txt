@@ -1,0 +1,18 @@
+Q1. GitHub reconnaît l'auteur d'un commit grâce à son email. Avec le même email que mon compte, mes commits sont reliés à mon profil. Sinon, ils apparaissent avec un auteur inconnu.
+
+Q2. GitHub refuse le mot de passe dans le terminal. Le jeton a des droits limités et peut être révoqué sans changer mon mot de passe. L'expiration fait qu'un jeton oublié ou volé arrête de marcher.
+
+Q3. (a) Vrai : le commit est local. (b) Faux : Git marche sans GitHub. (c) Faux : il faut git push. (d) Vrai : GitLab, Bitbucket ou un serveur interne. (e) Vrai.
+
+Q4. Git est un carnet de brouillon où je note chaque version de mon devoir ; GitHub est le casier de la classe où je dépose une copie pour la partager.
+Mission A. Avant le push, GitHub affichait 2 commits. Après le push : 5 commits. Même liste et mêmes hash que git log --oneline.
+
+Mission B. Le commit enregistre le contenu du panier au moment du git add. La ligne "Au frigo une nuit" a été ajoutée après le add, elle n'était pas stagée, donc elle n'est pas partie sur GitHub.
+
+Q5. Le panier permet de choisir précisément ce qui part dans chaque commit (un sujet = un commit). Exemple : j'ai modifié crepes.txt et ma liste de courses perso, je committe seulement les crêpes.
+
+Q6. (a) fix(desserts): faute dans le tiramisu
+    (b) feat(plats): ajout de la soupe
+    (c) style(readme): mise en forme du README
+
+Q7. "ahead of 'origin/main' by 1 commit" veut dire que j'avais 1 commit en local que GitHub n'avait pas encore. GitHub n'affichait pas les crêpes car je n'avais pas encore fait git push.
